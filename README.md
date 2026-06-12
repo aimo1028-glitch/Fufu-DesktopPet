@@ -18,7 +18,10 @@
 
 [👉 **点击这里，直接下载 Fufu 桌面宠物安装包 (.exe)**](Fufu%20DesktopPet%20Installer.exe?raw=true)
 
-*(注：下载后双击运行即可。详细的使用教程可以查看本仓库内的 .txt 说明文件。)*
+*(注：下载后双击运行即可。详细的使用教程可以查看本仓库内的 .txt 说明文件。)*  
+
+或通过网盘下载  
+链接: https://pan.baidu.com/s/1iKQgD5Ziu6yFml3eB7Ckig?pwd=hjcm 提取码: hjcm 
 
 ---
 
