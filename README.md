@@ -16,7 +16,7 @@
 
 ## ⬇️ 软件下载与安装
 
-[👉 **点击这里，直接下载 Fufu 桌面宠物安装包 (.exe)**](Fufu%20DesktopPet%20Installer.exe)
+[👉 **点击这里，直接下载 Fufu 桌面宠物安装包 (.exe)**](Fufu%20DesktopPet%20Installer.exe?raw=true)
 
 *(注：下载后双击运行即可。详细的使用教程可以查看本仓库内的 .txt 说明文件。)*
 
